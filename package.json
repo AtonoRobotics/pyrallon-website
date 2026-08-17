@@ -1,0 +1,18 @@
+{
+  "name": "pyrallon-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pyrallon marketing site — static HTML/CSS/JS.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:preview": "node scripts/build.mjs --preview",
+    "serve": "node scripts/serve.mjs",
+    "mockups": "node scripts/render-mockups.mjs",
+    "qa": "node scripts/screenshot-pages.mjs",
+    "check": "node scripts/check-links.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.62.1"
+  }
+}
